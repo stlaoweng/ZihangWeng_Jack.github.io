@@ -10,7 +10,7 @@ wengzihang_jack@163.com；zihang.weng@polyu.edu.hk
 
 香港理工大学 土木及环境工程学系，冷真教授团队，博士后 
 
-研究方向为交通-设施-环境互馈下的安全、能耗与韧性影响评估。**主持国家自然科学基金青年基金项目（C类）**，发表学术论文**四十余**篇，其中以**第一作者/通讯作者**在Sustain. Cities Soc.(IF=13.3), Autom. Constr.(IF=12.6), Comput.-Aided Civ. Infrastruct. Eng.(IF=9.2), Friction(IF=8.2)等高水平期刊上发表SCI/EI/北大核心论文**二十余篇**，包含**12篇JCR一区**。获得国际PCT专利**2**项，授权发明专利**7**项，实用新型专利1项，软件著作权1项，参编地方标准1部，参编专著1部。作为**主要完成人**荣获**中国公路学会科技进步一等奖（2/15）**，并获得重庆市科技进步二等奖（9/15），中国交通运输协会科技进步一等奖（11/15），中国智能交通协会科技进步二等奖（6/10）等荣誉，研究成果入选**国家交通部重大科技创新成果**（论文类）、**ESI全球前1%高被引论文（3篇）**、**中国知网前1%高被引论文**。担任《Intelligent Transportation Infrastructure》、《长沙理工大学学报》**青年编委**，《Applied Science》、《Symmetry》的**客座编辑**，能源领域国际顶级会议Applied Energy Symposium 2026 **分会场主席**，交叉学科顶级会议Nexus Forum 2026 **分会场主席**，Springer Nature出版社评审编辑（Reviewing Editor），期刊《J. Transp. Eng. Part B Pavements》、《J. Road Eng.》优秀审稿专家和Autom. Constr.，IEEE Trans. Intell. Transp. Syst.，Advan. Eng. Inform，中国公路学报等四十余个学术期刊审稿人。
+研究方向为交通-设施-环境互馈下的安全、能源与韧性影响评估。**主持国家自然科学基金青年基金项目（C类）**，发表学术论文**四十余**篇，其中以**第一作者/通讯作者**在Sustain. Cities Soc.(IF=13.3), Autom. Constr.(IF=12.6), Comput.-Aided Civ. Infrastruct. Eng.(IF=9.2), Friction(IF=8.2)等高水平期刊上发表SCI/EI/北大核心论文**二十余篇**，包含**12篇JCR一区**。获得国际PCT专利**2**项，授权发明专利**7**项，实用新型专利1项，软件著作权1项，参编地方标准1部，参编专著1部。作为**第二完成人**荣获**中国公路学会科技进步一等奖（2/15）**，并获得重庆市科技进步二等奖（9/15），中国交通运输协会科技进步一等奖（11/15），中国智能交通协会科技进步二等奖（6/10）等荣誉，研究成果入选**国家交通部重大科技创新成果**（论文类）、**ESI全球前1%高被引论文（3篇）**、**中国知网前1%高被引论文**。担任《Intelligent Transportation Infrastructure》、《长沙理工大学学报》**青年编委**，《Applied Science》、《Symmetry》的**客座编辑**，能源领域国际顶级会议Applied Energy Symposium 2026 **分会场主席**，交叉学科顶级会议Nexus Forum 2026 **分会场主席**，Springer Nature出版社评审编辑（Reviewing Editor），期刊《J. Transp. Eng. Part B Pavements》、《J. Road Eng.》优秀审稿专家和Autom. Constr.，IEEE Trans. Intell. Transp. Syst.，Advan. Eng. Inform，中国公路学报等四十余个学术期刊审稿人。
 
 工作经历
 ======
@@ -68,7 +68,7 @@ Wu, D., Leong, M., **Weng, Z.*(共同通讯作者)**, Liu, C., Li, Y., Du, Y., e
 
 **Weng, Z. *(共同通讯作者)**, Galleguillos, M., Adey, B., Saviz, M., Du, Y. [Exploring Pavement Friction Variability Factors Using Ensemble Trees and Causal Inference](https://doi.org/10.1680/jinam.24.00028)[J]. Infrastructure Asset Management, 2025, 12 (3): 159–172. (JCR Q3, IF=1.5) 
 
-Cao J., **Weng, Z. *(共同通讯作者)**, He Y., et al. [Enhancement of Asphalt Pavement Friction Modelling Incorporating High-Resolution Tire-Road Contact Characteristics](https://doi.org/10.1080/14680629.2025.2588714)[J]. Road Materials and Pavement Design, 2025. (JCR Q2, IF=3.6)
+Cao J., **Weng, Z. *(共同通讯作者)**, He Y., et al. [Enhancement of Asphalt Pavement Friction Modelling Incorporating High-Resolution Tire-Road Contact Characteristics](https://doi.org/10.1080/14680629.2025.2588714)[J]. Road Materials and Pavement Design, 2026, 27(10), 3648–3679. (JCR Q2, IF=3.6)
 
 Chen P., Yang, H., Yang, H., Shi Q., and **Weng, Z.*(通讯作者)**. [Predicting Pavement Three-Dimensional Texture from Reflectance Intensity Images Using a conditional Generative Adversarial Network](https://doi.org/10.3390/app16115244)[J]. Applied Sciences, 2026. 16(11): 5244. (JCR Q2, IF=2.9) 
 
